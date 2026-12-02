@@ -38,3 +38,44 @@
 Missed-call text-back + instant lead follow-up for Portland/Gresham local-service businesses, sold at about $99-$249/mo per business, billed by a Whop (2.7%+$0.30) or Stripe payment link. Runner-up: keep Whop clipping on @ClipMintDailyTV as a $0 side bet (expect tens of dollars/month, not income). Realistic month 1: 0-2 paying clients = $0-~$500 gross; unsourced guess, no published newcomer conversion data. $0 startup holds only until a tool needs a card (needs Nicky's approval first).
 
 Step 3 NOT started. Waiting for Nicky's go-ahead.
+
+## 2026-12-02 — LaunchPad Step 3 (offer only)
+
+**Cost today: $0.** Nothing signed up for, sent, posted, purchased, or created on Whop.
+
+### What was built
+Plain-language offer for the missed-call text-back + instant lead follow-up service (Portland / Gresham local service businesses), saved in `/workspace/launchpad/step3/`:
+
+- `packages.md` — three tiers (Text Back $99, Text Back Plus $179, Text Back Multi $249), $0 setup, tool costs and margins, A2P 10DLC costs and timeline, and a description of a future Whop recurring payment link (not created).
+- `pitch.md` — one-page pitch built on the Quo 69% callback stat. No testimonials, no booking guarantees.
+- `faq.md` — 16 questions on contract, cancel, timing, phone number, cost, privacy, and texting rules.
+
+Step 4 (client list) was not started.
+
+### Tools chosen (not signed up)
+Default stack is one Quo workspace per client (Quo is the company formerly called OpenPhone):
+
+- Text Back: Quo Starter $19/user/month, monthly billing — https://www.quo.com/pricing
+- Plus and Multi: Quo Business $33/user/month — same page, and https://support.quo.com/core-concepts/administration/billing/pricing
+- Extra numbers on Multi: $5/month each — same support page
+- Booking link: Google Calendar appointment schedule, $0 — https://support.google.com/calendar/answer/10729749
+- Payment, when Nicky is ready: Whop recurring membership, 2.7% + $0.30 per successful domestic card payment — https://docs.whop.com/fees
+
+HighLevel ($97 / $297) was considered for later, if client count grows, and was not signed up. https://www.gohighlevel.com/pricing
+
+### A2P 10DLC (sourced)
+- Quo: $19.50 one-time to The Campaign Registry, then $1.50/month (EIN) or $2/month (sole proprietor); $15 to resubmit. Cannot register or text US numbers on the free trial. Timeline: most 24–48 hours, some up to 20 days, rare 30+; FAQ on the same page also says 5–7 business days to 30+. https://support.quo.com/getting-started/carrier-registration/carrier-registration
+- Twilio (industry fees, for context): $4.50 brand, $15 campaign vetting, $1.50–$10/month campaign; reviews up to 5 business days. https://help.twilio.com/articles/1260803965530-A2P-10DLC-Campaign-Registration-Guide , https://help.twilio.com/articles/11587910480155-A2P-10DLC-Campaign-Vetting-FAQ , https://www.twilio.com/docs/messaging/compliance/a2p-10dlc/quickstart
+
+### Package prices (why these numbers)
+Priced inside the sourced client-price range from Step 1: $97–$99 for one managed line, and $249 as a common resale list price. https://www.klingtec.agency/services/missed-call-text-back , https://www.gpitechusa.com/services/missed-call-text-back , https://completeline.app/agency
+
+### Approvals Nicky would need before anything is live
+- A paid Quo plan (card required): Starter $19/user/month and/or Business $33/user/month. The 7-day trial cannot text US numbers or start 10DLC.
+- A2P fees on that Quo account: $19.50 once per client, $1.50–$2/month, and $15 if a rejected application must be resubmitted.
+- A paid automation plan only if the Plus/Multi same-day reminder cannot stay on a free plan.
+- Creating the three Whop recurring products and payment links (no Whop monthly fee; still wait for his go-ahead).
+- HighLevel or any other paid tool: not needed for this offer; ask first if that changes.
+
+### Pitch source
+69% of missed calls got no callback within 48 hours; ~15% left a voicemail; 82% will call a competitor (CallRail survey cited there). https://www.quo.com/blog/small-business-callback-statistics/
