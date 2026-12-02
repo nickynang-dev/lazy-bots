@@ -1,3 +1,40 @@
 # Clipper log
 
 - 2026-11-28 (test run): Picked Content Rewards 'Dr. Guillaume Dulude - Psychology Clipping' ($2/1K on YouTube for US/UK/AU views, ~$7.8K budget left). Made 3 vertical Shorts (35-40s, word-by-word captions, hook opener) from The Jordan Harbinger Show ep. + drafted titles/descriptions with #ad. Waiting on Nicky: approve clips; connect @ClipMintDailyTV in Zernio (no accounts connected).
+
+## LaunchPad
+
+## 2026-12-01 — LaunchPad Step 1 (research) + Step 2 (pick)
+
+**Cost today: $0.** Nothing signed up for, sent, posted, or purchased. Research only (web searches + public pages).
+
+### What I did
+- Researched prices, demand, saturation/scam risk for AI services AND other legit digital income (digital products, faceless YouTube, clipping, newsletter, affiliate, POD, freelancing, paid communities).
+- Pulled the Facebook reel Nicky shared (https://www.facebook.com/reel/1558216052782868, uploader "Harry Ranveer"). Caption has no list; the 5 ideas are on-screen text: (1) AI automation agency "$3K-$10K/month clients", (2) AI marketing services "$1K-$8K/month", (3) AI chatbot services "$500-$2K per bot", (4) AI content creation "$50-$200+ per piece", (5) AI SaaS company "$10K/month+ recurring". NONE of these numbers carries a source in the reel -> treated as unsourced. Video saved on the box at /workspace/reel/reel.mp4.
+
+### Ranking (monthly price clients pay / what a seller realistically gets) — sources
+1. Missed-call text-back + lead follow-up for local businesses: $97-$99/mo single line (+$197 setup at one vendor) https://www.klingtec.agency/services/missed-call-text-back , https://www.gpitechusa.com/services/missed-call-text-back ; reseller wholesale $79-$199/client, vendor-suggested resale $249/$499 (vendor claim) https://completeline.app/agency . Demand: 69% of missed business calls get no callback in 48h (16.7M calls, Quo) https://www.quo.com/blog/small-business-callback-statistics/ ; only ~15% of missed callers leave voicemail (same page).
+2. AI receptionist (phone): retail benchmarks Goodcall $79-$299/mo https://www.goodcall.com/pricing ; Smith.ai free 25 calls, $150/75 calls https://smith.ai/pricing/ai-receptionist ; Ruby (human) $250-$1,725/mo. Resale guide: $250-$400/mo, cost ~$50-$120 (secondary source) https://whitelabelai.agency/white-label-ai-receptionist/
+3. Website AI chatbot: $49-$199/mo + $199-$499 setup (US) https://hostsb.com/ai-chat-assistant/ , https://ai.spireoagency.com/services/ai-website-chat , https://seoleadagency.com/ai-chatbot-widget
+4. Appointment-booking / AI front desk done-for-you: $299-$497/mo + $1,500-$2,500 setup https://www.tiltstack.com/services/ai-front-desk/ , https://replymaya.com/done-for-you
+5. Social content packages: small biz $100-$1,000/mo (WebFX, 620-marketer survey) https://www.webfx.com/social-media/pricing/how-much-does-social-media-marketing-cost/ ; 31% of agencies charge <$1,000, 49% $1,000-$2,499 (HeyOrca) https://www.heyorca.com/blog/how-to-price-social-media-services-2026
+6. AI ad creatives (UGC-style): $66-$99/ad; $474-$849/mo for 8-25 ads https://justmmedia.com/en/services/ai-ugc-ads/ (opened)
+7. Review replies: tools cost owners $9-$50/mo https://www.replifast.com/google-review-reply-software-pricing , https://www.replychampion.com/pricing -> commodity; only works as an add-on.
+8. Whop Content Rewards clipping (already in use): typical ~$1 per 1,000 views, 10% fee; 12% median effective-vs-advertised CPM; ~$27 per clipper typical https://clipdocker.com/blog/whop-clipping-rates-2026 , https://dev.to/tactful_anvil/i-pulled-the-payout-ledger-of-658-clipping-campaigns-the-median-one-pays-12-of-its-advertised-cpm-5g0k
+9. Affiliate (site/newsletter): beginners $0-$1,000/mo yr 1; ~23% earn nothing https://www.shareuhack.com/en/posts/what-is-affiliate-marketing
+10. Newsletter (Beehiiv): median 104 days to first dollar, 36 days to 1,000 subs (includes imported lists) https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026 ; Ad Network needs a paid plan (Lite $49/mo) https://www.beehiiv.com/pricing , https://www.beehiiv.com/support/article/17507491038231-ad-network-faq
+11. Digital products (Whop/Etsy/Gumroad): 66% of 253 surveyed earn $0; 75% of those with a sale earn <=$100/mo (small beginner-skewed sample) https://www.kate-hayes.com/blog/the-2026-digital-product-sellers-survey ; Whop: ~8-11% of products earn anything, median ~$74-$96/mo among earners https://whoptrends.com/blog/whop-creator-earnings-data-2026 ; Whop fee 2.7%+$0.30, no monthly fee https://docs.whop.com/payments-and-billing/fees/fees
+12. Paid community: same Whop data (median ~$74-$96/mo among earners); needs an existing audience.
+13. Faceless YouTube (ad revenue): YPP needs 1,000 subs + 4,000 watch hrs or 10M Shorts views/90d; "inauthentic/mass-produced" and reused-content rules https://support.google.com/youtube/answer/72851 , https://support.google.com/youtube/answer/1311392
+14. Upwork/Fiverr AI freelancing: ~40% of postings hire, ~11 proposals/hire; commodity AI work per-contract earnings fell 13% (secondary) https://doesitpay.org/freelancing/research/ , https://www.indiehackers.com/post/ai-side-hustles-2026-what-upwork-and-fiverrs-own-data-says-about-ai-freelancing-4Je4b0lytdmiuB1BOAZB
+15. Print on demand: ~$6-$10 net per tee, $0-$100/mo first 6 months typical, heavy saturation https://doesitpay.org/print-on-demand/ , https://automatedwealthlab.com/print-on-demand-margins-2026/
+
+### Honesty notes
+- "AI automation agency" hype: income claims mostly self-reported; of 43 n8n partner firms, 42 take no project under $1,000, but newcomers see $100-$400 jobs; nobody publishes how many newcomers land a client https://www.doesitpay.org/ai-automation-agency/research/ (opened). Reel's $3K-$10K/mo and "$10K/mo AI SaaS" are unsourced; "$500-$2K per bot" is above the sourced US $199-$499 setup range.
+- Text-back needs carrier A2P 10DLC registration (HighLevel: $22.50 one-time + monthly campaign fee) https://getpeacecall.com/sell-missed-call-text-back/ ; cold email falls under CAN-SPAM, no B2B exemption (per FTC, as quoted on the Does It Pay page).
+- Speed-to-lead odds (5-min vs 30-min contact) come from a 2007 vendor-run study; treat as directional https://peregrinelead.com/guides/lead-response-time-statistics (from search summary, not opened).
+
+### PICK (Step 2)
+Missed-call text-back + instant lead follow-up for Portland/Gresham local-service businesses, sold at about $99-$249/mo per business, billed by a Whop (2.7%+$0.30) or Stripe payment link. Runner-up: keep Whop clipping on @ClipMintDailyTV as a $0 side bet (expect tens of dollars/month, not income). Realistic month 1: 0-2 paying clients = $0-~$500 gross; unsourced guess, no published newcomer conversion data. $0 startup holds only until a tool needs a card (needs Nicky's approval first).
+
+Step 3 NOT started. Waiting for Nicky's go-ahead.
