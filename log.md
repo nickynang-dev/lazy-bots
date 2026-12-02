@@ -79,3 +79,34 @@ Priced inside the sourced client-price range from Step 1: $97–$99 for one mana
 
 ### Pitch source
 69% of missed calls got no callback within 48 hours; ~15% left a voicemail; 82% will call a competitor (CallRail survey cited there). https://www.quo.com/blog/small-business-callback-statistics/
+
+## 2026-12-02 (part 2) — LaunchPad Steps 4, 5, 6 (research and drafts only)
+
+**Cost today: $0.** Nothing signed up for, sent, posted, called, texted, purchased, or created on Whop or Quo.
+
+### Step 4: leads
+- 20 owner-operated or small businesses in Portland and Gresham, OR, saved to `/workspace/launchpad/step4/leads.csv` and `leads.md`.
+- Method: Google Maps (PlacesSearch, 5 calls allowed per run) for plumbers, HVAC, auto repair, barbers and garage doors; web search plus each business's own website for electricians, locksmiths, roofers, salons, dentists and mobile detailers.
+- Google ratings read directly from Google Maps for 8 leads; the rest come from third-party pages that mirror Google and are marked "not opened directly."
+- Public emails recorded only where shown publicly; 5 leads have no confirmed email (DM only). A few addresses came from directories and are flagged.
+- Dropped as not a fit: Efficiency Heating & Cooling (3 offices), A&E Plumbing Heating & Air, Blue Moon Roofing, City Lock & Key (reviews say closed for months), Value Garage Door, Sky Heating, D&L Garage Doors, Tustan.
+- Evidence of unanswered calls is thin and honestly labeled: Lomeli's has a third-party AI summary of a Google 1-star review (not opened); Gresham Locksmith has a directory review mentioning callers put on hold; Clean Carma and PDX Garage Door are solo/owner-on-job cases from their own sites.
+- Hottest three: Lomeli's Auto Repair, Clean Carma, Gresham Locksmith Inc.
+
+### Step 5: outreach drafts
+- `/workspace/launchpad/step5/outreach.md`: 20 emails (each under 120 words, with subject and CAN-SPAM footer placeholders for physical address and opt-out) and 20 DMs (each under 300 characters). All use the Quo stat (69% of missed calls got no callback within 48 hours, from 16.7M calls): https://www.quo.com/blog/small-business-callback-statistics/
+- DRAFTS ONLY. Not sent. Emails flagged "do not send" where no public address is confirmed.
+- Recommendation recorded: send DMs through the business's own contact form or social inbox, not as cold SMS.
+
+### Step 6: delivery plan
+- `/workspace/launchpad/step6/delivery-plan.md`: hour-by-hour plan from yes to set-up-and-tested within 24 hours, using Quo, Google Forms and Calendar (free), and a Whop recurring payment link.
+- Texting waits on A2P 10DLC approval (Quo: most 24–48 hours, some up to 20 days, a few 30+; 5–7 business days to 30+ per its FAQ): https://support.quo.com/getting-started/carrier-registration/carrier-registration . Quo trial cannot text US numbers: https://support.quo.com/core-concepts/administration/billing/managing-your-trial
+- Whop fees 2.7% + $0.30: https://docs.whop.com/fees . Quo pricing: https://www.quo.com/pricing . Google Calendar appointment schedule (free personal account with limits): https://support.google.com/calendar/answer/10729749
+- Small fix to `step3/packages.md`: the free Google Calendar booking link now notes its free-account limits.
+
+### Open items for Nicky
+1. Approve creating the Whop recurring products and payment links.
+2. Approve a paid Quo plan per client, plus the $19.50 registration, $1.50–$2/month, and $15 resubmission.
+3. Approve a reminder tool for Plus/Multi (Zapier/Make free-plan limits not verified), or sell Plus without the timed reminder.
+4. Confirm with Quo that one account may manage client workspaces (not verified).
+5. Approve each outreach message before anything is sent; fill the sender name, business name and mailing address placeholders.
