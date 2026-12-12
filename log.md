@@ -110,3 +110,55 @@ Priced inside the sourced client-price range from Step 1: $97–$99 for one mana
 3. Approve a reminder tool for Plus/Multi (Zapier/Make free-plan limits not verified), or sell Plus without the timed reminder.
 4. Confirm with Quo that one account may manage client workspaces (not verified).
 5. Approve each outreach message before anything is sent; fill the sender name, business name and mailing address placeholders.
+
+## 2026-12-11 — LaunchPad: Whop product path (second $0 track)
+
+**Cost today: $0.** Nothing created, published, sent, posted, purchased, or signed up for. Whop, X and Beehiiv were not changed.
+
+### Why
+The local missed-call outreach is waiting on Nicky's sender name, business name and mailing address. Nicky asked to keep working on another way to make money meanwhile.
+
+### Whop audit (read-only)
+- Account: **Momentum Lab** (biz_4Hb74oFY3RPr4N, route momentum-lab-d806), type education, created 2026-11-28, status active. Owner username strayearnest83, email nickynang@gmail.com.
+- Products: **0**. Payments: **0**. Memberships: **0**. Recommended actions: none. total_earned_usd: 0. USD balance: 0. Volume: 0.
+- Capabilities: card payments, bank payments and ads active. **Standard payout, instant payout, crypto payout and transfers: inactive.**
+- Required actions on the account: (1) verify identity to unlock payouts and cards, (2) enable 2FA for payouts and transfers. Withdrawal schedule: manual. Reserve hold period listed as 90 days.
+- No terms, privacy or return policy, description or logo set on the store yet.
+- Note: listProducts without an account filter returned other sellers' marketplace products. Those are not Nicky's.
+
+### Decision
+Chose **Turo Host Operations & Airport Delivery Kit** over the missed-call DIY playbook. Reasons: Nicky actually runs the Turo fleet (real experience), the buyer group is findable and has proven spending on Turo tools, and the missed-call playbook would compete with our own paid service and needs unverified claims. Price: **$29 one-time** (comparables below).
+
+### Sourced comparables (seen 2026-12-11)
+- Etsy SageFinancials Turo Host Spreadsheet: $15.55 ($6.22 with bundle offer), 0 sales: https://www.etsy.com/listing/4626046790/turo-host-spreadsheet-car-rental-fleet
+- Gumroad owbstore Turo Income Expense Tracker: $22.03: https://owbstore.gumroad.com/l/Turospreadsheet
+- Gumroad Calvince Turo Hosting 101: $10.89: https://calvince.gumroad.com/l/sslwzc
+- Nomad Rentals Turo Host Toolkit: $39 founding (through Dec 31, 2026), then $49: https://nomadrentalco.com/hosts/
+- Udemy Turo Host Profits in Excel: $39.99: https://www.udemy.com/course/turo-host-profits-in-excel-profit-per-car-per-trip/
+- Etsy search results (not opened directly, HTTP 403): $6.97 (8 reviews), $12.00 (77 reviews), $39.93 (29 reviews)
+- Whop courses/coaching via whoptrends.com (third-party): $150 one-time and $1,250/mo: https://whoptrends.com/products/courses-only-f8 and https://whoptrends.com/products/turo-package. Whop pages show 0 to 29 members joined; sales volume not verifiable.
+
+### Rule sources used in the product (Turo rules as of Oct-Dec 2026)
+- Turo earnings plans 70/80/90 with $250 / $1,500 / $2,750 damage responsibility; $12,500 break-even: https://taylorsfleet.com/guide/turo-earnings-plans and https://fleetiqo.com/blog/turo-earnings-plans-break-even
+- Delivery fee share from Oct 8, 2026, prohibited charges, airport timing and fines, June 23, 2026 parking changes: https://taylorsfleet.com/guide/turo-delivery (cites Turo Help Center pages, incl. https://help.turo.com/en_us/vehicle-delivery-hosts-B1HUH4eVq and https://help.turo.com/airports-with-delivery-permits-us-hosts-Hkc1LEl4q)
+- IRS 2026 mileage: 72.5 cents before Jul 1, 76 cents from Jul 1: https://www.irs.gov/tax-professionals/standard-mileage-rates
+- I could not open Turo's own PDX host page contents (empty fetch), so the guide does not state PDX-specific rules. It tells the buyer to read it.
+
+### Built (all in /workspace/launchpad/whop-product/)
+- Turo-Host-Operations-Playbook.pdf (14 pages, Chrome headless render, visually checked)
+- Turo-Host-Operations-Workbook.xlsx (blank) and ...-EXAMPLE.xlsx (made-up data): 11 tabs, 7,526 formulas each. Recalculated in LibreOffice: 0 formula errors; example outputs checked by hand (trip net, car P&L totals match Monthly totals, delivery calculator reproduces the -$18 / $82.50 break-even example, plan compare $12,500 break-even, price calculator).
+- Turo-Host-Templates-and-SOPs.md and .docx (15 guest messages, review replies, SOPs, driver and cleaner briefs)
+- Turo-Host-Printable-Checklists.pdf (5 pages)
+- START-HERE.txt, bundle.zip (7 files, 424 KB)
+- whop-listing.md (title, price, description, comparables, 3 promo drafts)
+- Build sources: /workspace/launchpad/whop-src/ (build_xlsx.py, guide.html, checklists.html)
+
+### Honest expectations
+No data on conversion for a brand-new Whop listing. The Etsy market for Turo spreadsheets is crowded and cheap. Expect 0 sales until traffic is sent to it. Not a promise of income.
+
+### Open items for Nicky
+1. Approve title, price ($29 or $19 launch), description and refund wording.
+2. Approve creating the product on Momentum Lab with bundle.zip (or upload it himself in the dashboard).
+3. Complete Whop identity verification and 2FA before any payout.
+4. Approve each promo post separately (X, Reddit, YouTube community). Check Reddit self-promotion rules first.
+5. Still pending from before: sender name, business name and mailing address for the missed-call outreach emails.
